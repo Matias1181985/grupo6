@@ -1,0 +1,20 @@
+ENSAYO
+soporte técnico
+arquitecturas soportadas
+comunidad - desarrollo
+entornos empresariales
+procesos en ejecución
+red hat
+------------------------------------multiple choice
+año lanzamiento
+archivos de bitacora
+which
+history
+ifup
+002 --- aclarar archivo ordinario
+
+---------------------------------- blank space
+1991
+Standard (reléase)
+Rolling (reléase)
+ifup
